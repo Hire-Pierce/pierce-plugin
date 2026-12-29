@@ -1,0 +1,35 @@
+{
+  "name": "pierce",
+  "version": "1.1.0",
+  "description": "Your AI go-to-market employee for marketing, sales and customer success. It follows your ads, leads and CRM, flags missed follow-ups, prepares changes for approval, and gives leaders the numbers.",
+  "author": {
+    "name": "Pierce",
+    "email": "hello@hirepierce.com"
+  },
+  "homepage": "https://hirepierce.com",
+  "license": "MIT",
+  "keywords": [
+    "AI employee",
+    "AI agent",
+    "go-to-market",
+    "GTM",
+    "marketing",
+    "sales",
+    "customer success",
+    "RevOps",
+    "CRM",
+    "HubSpot",
+    "Slack",
+    "lead follow-up",
+    "lead routing",
+    "outbound",
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads",
+    "attribution",
+    "pipeline reporting",
+    "interactive product demo"
+  ],
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/Hire-Pierce/pierce-plugin"
+}
